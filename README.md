@@ -6,6 +6,26 @@ The Loan Portfolio & Risk Analysis Dashboard is an interactive Power BI project 
 
 This dashboard provides meaningful insights into loan portfolio performance through interactive visualizations, key performance indicators (KPIs), and advanced Power BI features.
 
+👨‍💻 Project Details
+
+- Project Type: Individual Project
+- Project Status: Completed
+- Organization: Aayan Multitrade LLP
+- Project Timeline: Completed during my probation period.
+
+💼 My Role & Responsibilities
+
+I independently worked on this project during my probation period at Aayan Multitrade LLP.
+
+My responsibilities included:
+
+- Understanding the project requirements and dataset.
+- Data cleaning and transformation using Power Query.
+- Creating DAX measures and KPIs.
+- Developing interactive dashboards and visualizations.
+- Implementing advanced Power BI features.
+- Analyzing loan portfolio performance and risk-related insights.
+
 📂 Dataset Overview
 
 - Total Records: 100,000
