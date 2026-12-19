@@ -10,6 +10,7 @@ This dashboard provides meaningful insights into loan portfolio performance thro
 
 - Project Type: Individual Project
 - Project Status: Completed
+- Role: Data Analyst
 - Organization: Aayan Multitrade LLP
 - Project Timeline: Completed during my probation period.
 
@@ -38,14 +39,37 @@ My responsibilities included:
 - Power Query: Data Extraction, Cleaning, and Transformation
 - DAX: Measures, Calculations, and KPI Development
 
-📑 Dashboard Pages
+📊 Dashboard Pages & Preview
 
-The dashboard consists of four main analytical pages:
+1. Home Page
 
-1. Overview: Provides a complete summary of the loan portfolio using key KPIs and performance visuals.
-2. Customer Analysis: Analyzes customer profiles, loan patterns, and customer-related performance.
-3. Risk Analysis: Evaluates loan defaults, repayment performance, and risk-related metrics.
-4. Loan Details: Provides detailed loan-level information using drill-through functionality.
+The Home Page provides an introduction to the Loan Portfolio & Risk Analysis Dashboard and allows users to navigate to different analytical pages.
+
+![Home Page](https://raw.githubusercontent.com/dipak-data-analyst/loan-portfolio-risk-analysis-dashboard/main/screenshots/Loan%20-%20Home.png)
+
+2. Overview Page
+
+The Overview Page provides a complete summary of the loan portfolio using key performance indicators (KPIs) and performance visuals.
+
+![Overview Page](https://raw.githubusercontent.com/dipak-data-analyst/loan-portfolio-risk-analysis-dashboard/main/screenshots/Loan%20-%20Overview.png)
+
+3. Customer Analysis Page
+
+The Customer Analysis Page analyzes customer profiles, loan patterns, and customer-related performance to understand customer behavior.
+
+![Customer Analysis](https://raw.githubusercontent.com/dipak-data-analyst/loan-portfolio-risk-analysis-dashboard/main/screenshots/Loan%20-%20Customer%20Analysis.png)
+
+4. Risk Analysis Page
+
+The Risk Analysis Page evaluates loan defaults, repayment performance, and risk-related metrics to identify potential risk areas.
+
+![Risk Analysis Page](https://raw.githubusercontent.com/dipak-data-analyst/loan-portfolio-risk-analysis-dashboard/main/screenshots/Loan%20-%20Risk%20Analysis.png)
+
+5. Loan Details Page
+
+The Loan Details Page provides detailed loan-level information using drill-through functionality for deeper analysis.
+
+![Loan Details Page](https://raw.githubusercontent.com/dipak-data-analyst/loan-portfolio-risk-analysis-dashboard/main/screenshots/Loan%20-%20Loan%20Details.png)
 
 📈 Key Performance Indicators (KPIs)
 
